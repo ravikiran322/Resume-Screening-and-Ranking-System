@@ -1,0 +1,9 @@
+pandas>=2.0.0
+numpy>=1.24.0
+scikit-learn>=1.2.0
+pdfplumber>=0.9.0
+python-docx>=0.8.11
+nltk>=3.8.1
+sentence-transformers>=2.2.2
+joblib>=1.2.0
+reportlab>=4.0.0

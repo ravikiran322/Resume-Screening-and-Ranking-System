@@ -1,0 +1,27 @@
+Ian Malcolm
+===========
+Email: ianmalcolm@example.com | Phone: (555) 987-6543 | Seattle, WA
+
+PROFESSIONAL SUMMARY
+--------------------
+Distinguished ML Research Scientist with a PhD and 10 years of experience designing cutting-edge machine learning and deep learning neural architectures.
+
+TECHNICAL SKILLS
+----------------
+Python, Machine Learning, Deep Learning, NLP, Computer Vision, Tensorflow, PyTorch, Scikit-learn, Numpy, Scipy, Leadership, Problem Solving
+
+WORK EXPERIENCE
+---------------
+Total Experience: 10 years
+
+Principal ML Researcher | Cybernetics Institute
+Employment Period: 2019 - Present
+Led research initiatives on Deep Learning and Natural Language Processing. Deployed PyTorch models. Wrote Python, Numpy, and Scipy algorithms for complex mathematical processes.
+
+Machine Learning Engineer | InGen BioTech
+Employment Period: 2015 - 2019
+Designed computer vision and deep learning classifiers using Tensorflow and Scikit-learn. Maintained high coding standards with Git.
+
+EDUCATION
+---------
+PhD in Applied Mathematics, Princeton University (2015)

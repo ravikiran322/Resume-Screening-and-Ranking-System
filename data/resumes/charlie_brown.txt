@@ -1,0 +1,27 @@
+Charlie Brown
+=============
+Email: charliebrown@example.com | Phone: (555) 987-6543 | Seattle, WA
+
+PROFESSIONAL SUMMARY
+--------------------
+Data Scientist with a PhD in Statistics and 4 years of experience translating complex business requirements into machine learning solutions.
+
+TECHNICAL SKILLS
+----------------
+Python, R, SQL, Machine Learning, Pandas, Numpy, Scikit-learn, Tableau, Git, Problem Solving
+
+WORK EXPERIENCE
+---------------
+Total Experience: 4 years
+
+Data Scientist | Insight Analytics
+Employment Period: 2021 - Present
+Developed predictive models in Python using Scikit-learn and Pandas. Conducted statistical hypothesis tests. Created dashboards in Tableau to share insights with stakeholders. Used SQL for data extraction.
+
+Statistical Researcher | UW Research Lab
+Employment Period: 2019 - 2021
+Applied statistical modeling and data analysis using Python and R. Published research papers on multivariate regression models.
+
+EDUCATION
+---------
+PhD in Statistics, University of Washington (2021)

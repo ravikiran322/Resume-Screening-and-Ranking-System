@@ -1,0 +1,15 @@
+Position: Senior Data Scientist and Machine Learning Engineer
+Location: Remote
+Overview:
+We are looking for a Senior Data Scientist / Machine Learning Engineer to design, build, and deploy ML models. You will work with large datasets, build data pipelines, train machine learning algorithms, and deploy them on cloud platforms.
+
+Required Skills:
+- Python, SQL, Machine Learning, Deep Learning, Scikit-learn, PyTorch, Pandas, Numpy
+- Cloud Platforms: AWS (Amazon Web Services), Docker, Git, GitHub
+- Soft Skills: Leadership, Communication, Problem Solving
+
+Required Experience:
+- 5+ years of professional experience in software engineering, machine learning, or data science.
+
+Education:
+- Master's degree or PhD in Computer Science, Statistics, Mathematics, or a related technical field.

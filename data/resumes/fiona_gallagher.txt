@@ -1,0 +1,27 @@
+Fiona Gallagher
+===============
+Email: fionagallagher@example.com | Phone: (555) 987-6543 | Seattle, WA
+
+PROFESSIONAL SUMMARY
+--------------------
+Senior Full Stack Software Engineer with 7 years of experience engineering production-grade web systems from frontend to database and cloud hosting.
+
+TECHNICAL SKILLS
+----------------
+React, Node.js, Express.js, Python, Flask, MongoDB, PostgreSQL, AWS, Docker, Git, GitHub, CI/CD, Leadership
+
+WORK EXPERIENCE
+---------------
+Total Experience: 7 years
+
+Full Stack Engineer | Synergy Solutions
+Employment Period: 2020 - Present
+Architected single page web apps with React. Wrote Python Flask and Node.js APIs. Deployed applications on AWS using Docker. Mentored junior software developers.
+
+Software Engineer | TechStart Inc
+Employment Period: 2017 - 2020
+Maintained frontend components and SQL database schemas. Set up GitHub action pipelines.
+
+EDUCATION
+---------
+Bachelor of Science in Computer Science, University of Illinois (2017)
